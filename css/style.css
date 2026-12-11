@@ -41,6 +41,37 @@
     color: rgb(255 255 255 / 75%);
 }
 
+.feature-section {
+    background: #f8faff;
+}
+
+.feature-intro {
+    max-width: 720px;
+}
+
+.feature-card {
+    overflow: hidden;
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 2rem rgb(20 35 60 / 12%) !important;
+}
+
+.feature-card-image {
+    height: 220px;
+    object-fit: cover;
+}
+
+.feature-card-label {
+    color: #0d6efd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
 @media (max-width: 575.98px) {
     .site-carousel .carousel-item {
         min-height: 340px;
