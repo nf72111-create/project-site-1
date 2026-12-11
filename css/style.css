@@ -135,6 +135,79 @@
     font-size: 0.875rem;
 }
 
+.site-footer {
+    padding: 3rem 0 1.5rem;
+    color: #fff;
+    background: #111827;
+}
+
+.footer-callout {
+    padding: 2rem;
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: 1.25rem;
+    background: linear-gradient(110deg, #1d4ed8, #7048c8);
+}
+
+.footer-eyebrow {
+    display: inline-block;
+    margin-bottom: 0.65rem;
+    color: rgb(255 255 255 / 75%);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.footer-brand {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-brand span {
+    color: #8fb5ff;
+}
+
+.footer-description {
+    max-width: 360px;
+    color: #aeb8c9;
+}
+
+.footer-heading {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.footer-links {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0;
+    color: #aeb8c9;
+    font-size: 0.9rem;
+}
+
+.footer-links a,
+.footer-bottom a {
+    color: #aeb8c9;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    padding-top: 1.25rem;
+    border-top: 1px solid rgb(255 255 255 / 12%);
+    color: #aeb8c9;
+    font-size: 0.85rem;
+}
+
 @media (max-width: 991.98px) {
     .hero-section {
         min-height: auto;
@@ -142,5 +215,11 @@
 
     .hero-art {
         min-height: 360px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .footer-callout {
+        padding: 1.5rem;
     }
 }
